@@ -2,19 +2,13 @@
 
 **“An evolving knowledge base bridging computing with other domains.”**
 
----
-
 Repository containing learning paths and notes for applications of computational thinking in various domains.
-
----
 
 ## Domains available right now
 
 - Math 4 Computer Science
 - Financial Computing
   (more to be added)
-
----
 
 ## Contributing
 
